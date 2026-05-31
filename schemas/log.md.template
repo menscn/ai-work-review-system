@@ -1,0 +1,18 @@
+# Operation Log
+
+This file is append-only. Record meaningful runtime operations so future AI sessions can understand how the wiki changed.
+
+## Format
+
+```markdown
+## YYYY-MM-DD HH:MM - operation-name
+
+- Source: path-or-description
+- Changed pages: path-or-none
+- Pending confirmation: item-or-none
+- Notes: short summary
+```
+
+## Entries
+
+- 待补充

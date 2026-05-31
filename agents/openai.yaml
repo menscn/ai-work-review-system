@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 工作流构建器"
+  short_description: "初始化、修复、升级并交接本地工作复盘系统"
+  default_prompt: "Use $ai-work-review-system 帮我构建并交接一套本地 AI 工作记录与复盘系统。"

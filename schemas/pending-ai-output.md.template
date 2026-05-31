@@ -1,0 +1,22 @@
+---
+status: pending-review
+created_at: {{DATETIME}}
+source:
+  - {{SOURCE}}
+suggested_destination: 待确认
+needs_user_confirmation: true
+---
+
+# {{TITLE}}
+
+## 内容
+
+待补充。
+
+## 建议用户审核点
+
+- 待补充
+
+## 建议归档位置
+
+- 待确认
